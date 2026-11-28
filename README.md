@@ -84,14 +84,14 @@ The interactive Power BI file is available in the Power BI folder.
 Revenue grew by 52.3% in 2025, rising from ₦1.41billion to ₦2.15billion. Despite this growth, the business recorded a larger loss in the previous year.
 |Financial Indicator|2024|2025
 |--------|-----------------|--------------|
-|Revenue|₦1,410.10b|₦2,152.18b
-|Cost of Sales|₦1,174.12b|₦1,901.09b
-|Operating Expenses|₦888.65m|₦1,581.89b
+|Revenue|₦1,410.10m|₦2,152.18m
+|Cost of Sales|₦1,174.12m|₦1,901.09m
+|Operating Expenses|₦888.65m|₦1,581.89m
 |Gross Profit|₦235.97m|₦251.09m
 |Gross Profit Margin|16.73%|11.67%
-|Operating Profit|-₦652.68m|-₦1,330.8b
+|Operating Profit|-₦652.68m|-₦1,330.8m
 |Operating Profit Margin|-46.29%|-61.83%
-|Profit Before Tax|-₦691.10m|-₦1,375.38b
+|Profit Before Tax|-₦691.10m|-₦1,375.38m
 
 Cost of Sales increased by 61.92%, while operating expenses rose by 78.01%. Both grew faster than revenue, putting further pressure on profit margins.
 
